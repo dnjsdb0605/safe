@@ -1,0 +1,6 @@
+{
+  "name": "학교 안전 수호대: 캠퍼스 세이프티",
+  "description": "WebGL2 3D 오픈 캠퍼스에서 학교 내 다양한 안전사고의 위험성을 간접 체험하고 올바른 응급 대처법과 예방 수칙을 배우는 교육용 시뮬레이션 게임",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
